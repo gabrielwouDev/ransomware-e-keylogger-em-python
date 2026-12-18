@@ -1,0 +1,3 @@
+Seus arquivos foram criptografados!
+Mande 1 em bitcoin para o endereço X e envie o comprovante
+Depois disso, enviaremos a chave para você recuperar seus dados
